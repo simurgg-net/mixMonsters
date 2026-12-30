@@ -1,9 +1,0 @@
-/* üst bardaki "TOP SECRET" klasör butonu */
-#fb{flex:none;display:flex;align-items:center;gap:8px;height:42px;padding:0 14px 0 8px;border:2px dashed #ffd24d;border-radius:14px;background:linear-gradient(135deg,#d92638,#9e1123);color:#fff;cursor:pointer;font:700 13px "Fredoka",system-ui,sans-serif;letter-spacing:1.4px;text-transform:uppercase;box-shadow:0 4px 0 #630814,inset 0 0 0 2px #ffffff22;transition:transform .1s,box-shadow .1s,filter .15s}
-#fb svg{width:30px;height:auto;display:block;filter:drop-shadow(0 2px 2px #0004)}
-#fb span{text-shadow:0 1px 0 #630814}
-#fb:hover{filter:brightness(1.12);transform:translateY(-1px)}
-#fb:active{transform:translateY(3px);box-shadow:0 1px 0 #630814}
-#fb.vurgula{animation:fbPulse .7s ease-in-out 2}
-@keyframes fbPulse{0%,100%{transform:scale(1);box-shadow:0 4px 0 #630814,inset 0 0 0 2px #ffffff22}50%{transform:scale(1.07);box-shadow:0 4px 0 #630814,0 0 0 6px #ffd24d88,inset 0 0 0 2px #ffffff44}}
-@media (max-width:420px){#fb span{display:none}#fb{padding:0 8px}}
